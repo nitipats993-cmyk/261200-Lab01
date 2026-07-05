@@ -121,7 +121,7 @@ public class Main {
 
             for (int j = 0; j < 12; j++) {
                 James.down();
-                James.forward(20);
+                James.forward(25);
                 James.up();
                 James.backward(20);
                 James.right(30);
